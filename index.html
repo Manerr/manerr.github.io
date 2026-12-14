@@ -1,12 +1,14 @@
 <!DOCTYPE html>
 <html>
+
 <head>
-    <title>Paul Thorel - Développeur fullstack</title>
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta charset="UTF-8" />
+	<title>Paul Thorel - Développeur fullstack</title>
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<meta charset="UTF-8" />
 
 	<meta name="description" content="Portfolio de Paul Thorel, développeur fullstack spécialisé Symfony.">
-	<meta name="keywords" content="Paul Thorel, développeur fullstack, développeur web, PHP, JavaScript, Symfony, portfolio, C++">
+	<meta name="keywords"
+		content="Paul Thorel, développeur fullstack, développeur web, PHP, JavaScript, Symfony, portfolio, C++">
 	<meta name="author" content="Paul Thorel">
 	<meta name="robots" content="index, follow">
 	<meta property="og:type" content="website">
@@ -22,389 +24,344 @@
 	<link rel="icon" href="./assets/favicon.ico" sizes="any">
 	<link rel="apple-touch-icon" href="./assets/apple-touch-icon.png">
 	<link rel="canonical" href="https://manerr.github.io/">
-	<link rel="stylesheet" href="./css/style.css">
-	<link rel="stylesheet" href="./css/media.css">
-
+	<link rel="stylesheet" href="./src/css/style.css">
 </head>
+
 <body>
-    
 
 
-	<main id="first-page">
-	<div id="scrolltimeline"></div>
-
-		<header>
-			<div id="header-body">
-				<a href="#"><h3 class="header-grad">Paul Thorel</h3></a>
-			
-				<div id="header-links">
-					<a href="#about" class="hover">Parcours</a>
-					<a href="#experience" class="hover">Expérience</a>
-					<a href="#projets" class="hover">Projets</a>
-				</div>
-			
-			
+	<header class="w-full h-20 fixed top-0 
+	transition-all flex z-10 -translate-y-22" id="nav-header">
+		<nav id="topnav" class="">
+			<span class="desc text-xl text-gray-600 font-light">Paul Thorel</span>
+			<div class="gap-3 flex ml-2 lspace2 uppercase">
+				<a href="#projects" class="subtlesm">Projets</a>
+				<a href="#about" class="subtlesm">Expérience</a>
 			</div>
-		</header>
-		
-
-
-		<h1 class="header-grad">
-			Développeur fullstack et logiciel
-		</h1>
-		<p>
-			Conception moderne et responsable d'applications web avec une solide expertise en PHP/Symfony, Javascript et C.
-		</p>
-		<nav>
-			<a href="#experience" class="grad">Parcours</a>
-			<a href="https://www.linkedin.com/in/paul-thorel-5632492a4/" class="contour" target="_blank" rel="noopener noreferrer">Linkedin</a>
 		</nav>
-		<a id="jumper" href="#about"><svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"></path></svg></a>
+	</header>
 
-	</main>
+	<div id="main">
 
-	<section id="about">
 
-		<article id="about-text">
-			<h3 class="header-text">Développeur Full-Stack polyvalent</h3>
+		<main class="screen bg-transparent" id="main-hero">
 
-					<p>Avec plus de 4 ans d'expérience en développement web et logiciel, j’ai évolué dans des environnements variés, de la création d'APIs à la refonte d’applications web.<br><br>Diplomé d'un bac+2,, et en troisième année d'un Bachelor, je suis capable d'une expertise sur des domaines variés, que ce soit du développement bas niveau, de la sécurité d'applications web ou encore de la gestion de bases de données.<br><br>
 
-Passionné par la création de solutions optimisées et performantes, je m’épanouis dans l’équilibre entre robustesse backend et interfaces modernes.<br><br>Du développement de fonctionnalités coté back comme front, à la refonte d'UI de sites web en passant par l'implémentation d'API, j’apporte adaptabilité, curiosité et engagement à chaque projet.</p>
+			<div class="absolute right-1.5 px-8 flex-row h-screen flex leading-1.5 uppercase text-xs  font-normal text-gray-600 lspace"
+				id="maddee">
+				<p>2023 - ∞</p><a class="mt-auto hov" href="https://github.com/manerr/manerr.github.io">source code</a>
+			</div>
 
-		<nav>
-			<a href="#experience" class="grad">Expérience</a>
-			<a href="https://github.com/manerr" class="contour">Github</a>
-		</nav>
+			<div class="screen-container items-start">
 
-		</article>
 
-		<ul id="skills">
-			<li>
-				<svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="8" x="2" y="2" rx="2" ry="2"></rect><rect width="20" height="8" x="2" y="14" rx="2" ry="2"></rect><line x1="6" x2="6.01" y1="6" y2="6"></line><line x1="6" x2="6.01" y1="18" y2="18"></line></svg>
+				<p class="lspace uppercase text-gray-600 text-xs">
+					Web · DevOps · Datamining
+				</p>
+				<h1 id="name">
+					Paul<br>
+					Thorel
+				</h1>
+				<p class="mt-4 mb-14 text-xl text-gray-600 lspace  font-light">
+					Développeur et créateur d'expériences <br>
 
-				<h3>Maitrise Backend</h3>
-				<p>Expertise avancée en PHP-Symfony pour développer et mettre en place des backends robustes et sécurisés.</p>
-			</li>
-			<li>
-				<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" id="s2"><rect width="7" height="9" x="3" y="3" rx="1"></rect><rect width="7" height="5" x="14" y="3" rx="1"></rect><rect width="7" height="9" x="14" y="12" rx="1"></rect><rect width="7" height="5" x="3" y="16" rx="1"></rect></svg>
+				</p>
 
-				<h3>Gestion du frontend</h3>
-				<p>Connaissance approfondie du frontend, que ce soit le classique html/css/js, mais aussi des incontournables comme Bootstrap/Jquery.</p>
-			</li>
-			<li>
-				<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"  id="s3"><path d="M18 5a2 2 0 0 1 2 2v8.526a2 2 0 0 0 .212.897l1.068 2.127a1 1 0 0 1-.9 1.45H3.62a1 1 0 0 1-.9-1.45l1.068-2.127A2 2 0 0 0 4 15.526V7a2 2 0 0 1 2-2z"></path><path d="M20.054 15.987H3.946"></path></svg>
 
-				<h3>Développement logiciel et devops</h3>
-				<p>Gestion de bases de données, maitrise des sytèmes compatibles Unix (Linux) ou encore développement système avec C/Python et assembleur.</p>
-			</li>
-		</ul>
-		
+				<a href="#about"
+					class="w-3 h-3 rounded-full border-4 bg-gray-800 border-white outline-2 outline-gray-600 absolute bottom-5 mx-auto left-6/12 -translate-x-6/12 block"
+					id="jumper"></a>
 
-	</section>
+			</div>
+		</main>
 
-	<section id="experience">
+		<section class="screen">
 
-		
+			<div class="screen-container">
 
-		<article id="exps">
 
-			<div class="theexp-header">
-			<h3 class="header-text">
-				Expérience
-			</h3>
-			<p>
-				Parcours professionnel, diplomes, projets et missions marquantes.
+
+
+
+				<div class="flex flex-col md:flex-row items-start gap-6 mt-64" id="about">
+					<div class="md:sticky top-22 flex-1">
+						<h2>Parcours</h2>
+						<p class="font-light leading-7 mt-12" style="--color:#3749b1;">
+
+							Depuis ces dernières années, j'ai travaillé sur des projets techniques et divers, de l'assembleur au datamining en passant par la mise au norme de serveurs ou du développement d'applications web. <br><br>
+							Dans le cadre de ma licence, j'ai notamment développé un algorithme de machine learning, permettant d'estimer le prix d'un bien immobilier avec plus de 30 critères.<br><br>
+							De part un nombre de sujets et de stacks traitées très variés, j'ai pu travailler avec un nombre de langages très important, allant d'applis webs avec des frameworks comme <span class="subtle-2">Svelte</span> ou <span class="subtle-2">Symfony</span>, en passant par du <span class="subtle-2">C</span> ou du <span class="subtle-2">Python</span>.
+
+						</p>
+					</div>
+
+					<ul class="gap-6 flex-1 flex flex-wrap items-stretch justify-stretch" >
+						<li class="exp proj" style="--color:#4937b1;">
+							<div class="proj-header">
+								<ul class="proj-skills">
+									<li><span class="icon icon-[devicon-plain--svelte]"></span></li>
+									<li><span class="icon icon-[devicon-plain--postgresql]"></span></li>
+									<li><span class="icon icon-[devicon-plain--php]"></span></li>
+									<li><span class="icon icon-[devicon-plain--git]"></span></li>
+								</ul>
+								<div class="proj-fake-image">
+									<span></span>
+									<span></span>
+									<span></span>
+									<span></span>
+									<span></span>
+								</div>
+							</div>
+
+							<div class="proj-body">
+
+								<p class="proj-type">2025-aujourdh'ui</p>
+								<h3 class="desc proj-tt">Développeur freelance</h3>
+								<p class="desc proj-desc text-gray-700">Applis webs, machine learning.</p>
+
+
+
+							</div>
+						</li>						
+						<li class="exp proj" style="--color:#37a7b1;">
+							<div class="proj-header">
+								<ul class="proj-skills">
+									<li><span class="icon icon-[devicon-plain--c]"></span></li>
+									<li><span class="icon icon-[devicon-plain--scikitlearn]"></span></li>
+									<li><span class="icon icon-[devicon-plain--bash]"></span></li>
+									<li><span class="icon icon-[devicon-plain--bootstrap]"></span></li>
+								</ul>
+								<div class="proj-fake-image">
+									<span></span>
+									<span></span>
+									<span></span>
+									<span></span>
+									<span></span>
+								</div>
+							</div>
+
+							<div class="proj-body">
+
+								<p class="proj-type">2025-2026</p>
+								<h3 class="desc proj-tt">Licence/Bachelor en Informatique</h3>
+								<p class="desc proj-desc text-gray-700">Data-mining, machine learning, développement de compilateurs et d'applications web.</p>
+							</div>
+						</li>
+						<li class="exp proj" style="--color:#4937b1;">
+							<div class="proj-header">
+								<ul class="proj-skills">
+									<li><span class="icon icon-[devicon-plain--wordpress]"></span></li>
+									<li><span class="icon icon-[devicon-plain--mysql]"></span></li>
+									<li><span class="icon icon-[devicon-plain--php]"></span></li>
+									<li><span class="icon icon-[devicon-plain--bootstrap]"></span></li>
+								</ul>
+								<div class="proj-fake-image">
+									<span></span>
+									<span></span>
+									<span></span>
+									<span></span>
+									<span></span>
+								</div>
+							</div>
+
+							<div class="proj-body">
+
+								<p class="proj-type">2024-2025</p>
+								<h3 class="desc proj-tt">Milliweb</h3>
+								<p class="desc proj-desc text-gray-700">Développeur fullstack, chargé du développement
+									et des améliorations produit.</p>
+							</div>
+						</li>
+						<li class="exp proj" style="--color:#37a7b1;">
+							<div class="proj-header">
+								<ul class="proj-skills">
+									<li><span class="icon icon-[devicon-plain--wordpress]"></span></li>
+									<li><span class="icon icon-[devicon-plain--mysql]"></span></li>
+									<li><span class="icon icon-[devicon-plain--php]"></span></li>
+									<li><span class="icon icon-[devicon-plain--bootstrap]"></span></li>
+								</ul>
+								<div class="proj-fake-image">
+									<span></span>
+									<span></span>
+									<span></span>
+									<span></span>
+									<span></span>
+								</div>
+							</div>
+
+							<div class="proj-body">
+
+								<p class="proj-type">2023-2025</p>
+								<h3 class="desc proj-tt">Brevet de Technicien Supérieur en informatique</h3>
+								<p class="desc proj-desc text-gray-700">Ce premier diplôme m'a permis d'aborder le monde
+									du travail avec des compétences dans des domaines techniques comme la <span
+										class="subtle-2">cyber</span>, ou les solutions <span
+										class="subtle-2">applicatives</span>.</p>
+
+
+							</div>
+						</li>
+					</ul>
+
+				</div>
+			</div>
+
+		</section>
+
+		<section class="screen" id="projects">
+			<div class="screen-container">
+				<h2 class="mb-1 mt-48 desc">Mes <span class="blue">projets</span></h2>
+
+
+				<ul id="proj-list">
+					<li class="proj" style="--color:#d2603f;">
+						<div class="proj-header">
+							<ul class="proj-skills">
+								<li><span class="icon icon-[devicon-plain--c]"></span></li>
+								<li><span class="icon icon-[devicon-plain--python]"></span></li>
+							</ul>
+							<div class="proj-fake-image">
+								<span></span>
+								<span></span>
+								<span></span>
+							</div>
+						</div>
+						<div class="proj-body">
+							<p class="proj-type">Logiciel</p>
+							<h3 class="desc proj-tt">Fcell</h3>
+							<p class="desc proj-desc">Un compilateur ultra-rapide pour un langage <i>esotérique</i>
+								étendu.</p>
+							<nav class="btn-list">
+								<a class="btn" href="https://github.com/manerr/fcell">Installer</a>
+								<a class="btn btnr" href="https://github.com/manerr/fcell">Code</a>
+
+							</nav>
+
+						</div>
+					</li>
+					<li class="proj" style="--color:#37a7b1;">
+						<div class="proj-header">
+							<ul class="proj-skills">
+								<li><span class="icon icon-[devicon-plain--vitejs]"></span></li>
+								<li><span class="icon icon-[devicon-plain--javascript]"></span></li>
+							</ul>
+							<div class="proj-fake-image">
+								<span></span>
+								<span></span>
+								<span></span>
+							</div>
+						</div>
+						<div class="proj-body">
+							<p class="proj-type">Appli web</p>
+							<h3 class="desc proj-tt">Lilibuild</h3>
+							<p class="desc proj-desc">Une appli de design de plans <i>TC</i>.</p>
+							<nav class="btn-list">
+								<a class="btn" href="https://github.com/manerr/lilibuild">Lancer</a>
+								<a class="btn btnr" href="https://github.com/manerr/lilibuild">Code</a>
+
+							</nav>
+
+						</div>
+					</li>
+					<li class="proj" style="--color:#37a7b1;">
+						<div class="proj-header">
+							<ul class="proj-skills">
+								<li><span class="icon icon-[devicon-plain--vitejs]"></span></li>
+								<li><span class="icon icon-[devicon-plain--css]"></span></li>
+								<li><span class="icon icon-[devicon-plain--javascript]"></span></li>
+							</ul>
+							<div class="proj-fake-image">
+								<span></span>
+								<span></span>
+								<span></span>
+							</div>
+						</div>
+						<div class="proj-body">
+							<p class="proj-type">Site web</p>
+							<h3 class="desc proj-tt">Ce portfolio</h3>
+							<p class="desc proj-desc">Portfolio le plus simple et minimaliste possible, avec
+								<i>Tailwind</i>.
+							</p>
+							<nav class="btn-list">
+								<a class="btn" href="https://github.com/manerr/manerr.github.io">Source</a>
+
+							</nav>
+
+						</div>
+					</li>
+					<li class="proj" style="--color:#8437b1;">
+						<div class="proj-header">
+							<ul class="proj-skills">
+								<li><span class="icon icon-[devicon-plain--mysql]"></span></li>
+								<li><span class="icon icon-[devicon-plain--php]"></span></li>
+								<li><span class="icon icon-[devicon-plain--bootstrap]"></span></li>
+							</ul>
+							<div class="proj-fake-image">
+								<span></span>
+								<span></span>
+								<span></span>
+							</div>
+						</div>
+						<div class="proj-body">
+							<p class="proj-type">Site web</p>
+							<h3 class="desc proj-tt">Mediatekformation</h3>
+							<p class="desc proj-desc">Appli web de formations, avec <i>Symfony</i> et <i>Boostrap</i>.
+							</p>
+							<nav class="btn-list">
+								<a class="btn" href="https://github.com/manerr/mediatekformation">Code source</a>
+
+							</nav>
+
+						</div>
+					</li>
+					<li class="proj w-full flex-1 relative not-sm:pt-12" id="moreskills">
+						<ul class="proj-skills" style="--color:#f6f6f6;">
+							<li><span class="icon icon-[devicon-plain--svelte]" style="--color:#ff3e00;"></span></li>
+							<li><span class="icon icon-[devicon-plain--pandas]" style="--color:#00e1ff;"></span></li>
+							<li><span class="icon icon-[devicon-plain--csharp]" style="--color:#4800ff;"></span></li>
+						</ul>
+						<div class="proj-body">
+							<h3 class="desc proj-tt">Et de nombreux projets non-publics</h3>
+							<p class="desc proj-desc">Logiciels internes, applications web, ou mise à niveau de
+								serveurs.</p>
+						</div>
+					</li>
+				</ul>
+				<div
+					class=" mt-6 w-full shadow-md cursor-pointer transition-shadow  rounded-3xl flex flex-col sm:flex-row gap-3 p-6 items-center outline outline-gray-300">
+					<p class="desc text-2xl">
+						Liens annexes.
+					</p>
+					<na class="sm:ml-auto flex flex-row gap-3">
+						<a href="https://github.com/manerr" class="btn" style="--color:#3760b1;">Github</a>
+						<a href="https://codepen.io/manerr" class="btnr btn">Codepen</a>
+
+						</nav>
+				</div>
+
+			</div>
+
+
+
+		</section>
+
+
+		<footer class="min-h-52 mt-auto mb-4 text-normal px-4 w-full text-gray-800 lspace uppercase font-light items-end flex-col flex">
+			<p class="mt-auto text-right">
+				<span class="text-xs">Aucun LLM utilisé sur ce portfolio.</span><br>
+				<span>&copy; Paul Thorel. 2023-26.</span>
+
 			</p>
-			</div>
 
-			<a class="exp-card">
 
-				<div class="exp-logo">
-					<div class="exp-logo-inner">
-						<img src="assets/briefcase.svg" alt="a briefcase icon">
-	
-					</div>
-				</div>
-				<div class="exp-body">
+		</footer>
 
-					<div class="exp-header">
-						<p class="exp-date">
-							2024-2025
-						</p>
+	</div>
 
-						<p class="exp-type">
-							Expérience
-						</p>
 
-					</div>
-
-
-					<h3>Développeur fullstack</h3>
-					<p class="exp-desc">
-						J'ai travaillé en tant que développeur fullstack, notamment pour l'entreprise Milliweb, une startup edtech.<br><br>
-						Mes missions consistaient à notamment utiliser de nombreuses API (utilisation d'openAI pour de l'analyse de documents et de la génération de questionnaires personnalisés), mais aussi développer et ajouter de nouvelles fonctionnalités, que ce soit back (statistiques, fonctionnalités de gestion), ou front (adapation responsive, meilleures UIs).
-					</p>
-
-
-				</div>
-
-
-			</a>
-
-			<a class="exp-card">
-
-				<div class="exp-logo">
-					<div class="exp-logo-inner">
-						<img src="assets/cap.svg" alt="a cap icon">
-	
-					</div>
-				</div>
-				<div class="exp-body">
-
-					<div class="exp-header">
-						<p class="exp-date">
-							2025-2026
-						</p>
-
-						<p class="exp-type">
-							Formation
-						</p>
-
-					</div>
-
-
-					<h3>Licence - IT Bachelor</h3>
-					<p class="exp-desc">
-						Ce second diplome vise a élargir mon domaine de compétences, avec un approfondissement de la programmation en bas niveau, de l'architecture des machines, et du développement système.<br><br>
-Il vise également à la préparation d'un Master.					
-
-
-					</p>
-
-
-				</div>
-
-
-			</a>
-
-
-
-			<a class="exp-card">
-
-				<div class="exp-logo">
-					<div class="exp-logo-inner">
-						<img src="assets/cap.svg" alt="a cap icon">
-	
-					</div>
-				</div>
-				<div class="exp-body">
-
-					<div class="exp-header">
-						<p class="exp-date">
-							2023-2025
-						</p>
-
-						<p class="exp-type">
-							Formation
-						</p>
-
-					</div>
-
-
-					<h3>BTS SIO - Technical Degree</h3>
-					<p class="exp-desc">
-						Ce premier diplome, de niveau bac+2, m'a permis de consolider ma solide expérience, et de valider mon appétence pour le développement fullstack.<br><br>
-J'ai notamment consolidé ma connaissance du framework Symfony et de Boostrap, et j'ai acquis des bases en cybersécurité, gestions d'incidents et de parcs informatiques.						
-
-
-					</p>
-
-
-				</div>
-
-
-			</a>
-
-			<!-- Empty place for jumping to projects -->
-			<div id="projets"></div>
-
-			<div class="theexp-header">
-			<h3 class="header-text">
-				Projets
-			</h3>
-			<p>
-				Applications web, libraries, programmation système.
-			</p>
-			</div>
-
-			<a class="exp-card" href="https://github.com/manerr/manerr.github.io">
-
-				<div class="exp-logo">
-					<div class="exp-logo-inner">
-						<img src="assets/laptop.svg" alt="a laptop icon">
-					</div>
-				</div>
-				<div class="exp-body">
-
-					<div class="exp-header">
-				
-						<p class="exp-platform">
-							Site web
-						</p>
-
-						<p class="exp-type">
-							Projet
-						</p>
-
-					</div>
-
-
-					<h3>Ce portfolio</h3>
-					<p class="exp-desc">
-						Portfolio responsive - avec un design simpliste, moderne et clair.<br><br>
-						
-					</p>
-
-
-				</div>
-
-
-			</a>
-
-			<a class="exp-card" href="https://github.com/manerr/lilibuild">
-
-				<div class="exp-logo">
-					<div class="exp-logo-inner">
-						<img src="assets/laptop.svg" alt="a laptop icon">
-	
-					</div>
-				</div>
-				<div class="exp-body">
-
-					<div class="exp-header">
-						<p class="exp-platform">
-							Jquery
-						</p>
-						<p class="exp-platform">
-							Appli web
-						</p>
-
-						<p class="exp-type">
-							Projet
-						</p>
-
-					</div>
-
-
-					<h3>Lilibuild</h3>
-					<p class="exp-desc">
-						Appli de design de plans au format vertical, de type RATP/IDFM.<br><br>
-						
-					</p>
-
-
-				</div>
-
-
-			</a>
-
-			<a class="exp-card" href="https://github.com/manerr/mediatekformation">
-
-				<div class="exp-logo">
-					<div class="exp-logo-inner">
-						<img src="assets/laptop.svg" alt="a laptop icon">
-	
-					</div>
-				</div>
-				<div class="exp-body">
-
-					<div class="exp-header">
-						<p class="exp-platform">
-							PHP Symfony
-						</p>
-						<p class="exp-platform">
-							Appli web
-						</p>
-
-						<p class="exp-type">
-							Projet
-						</p>
-
-					</div>
-
-
-					<h3>Mediatekformation</h3>
-					<p class="exp-desc">
-						Site de playlists et de vidéos d'autoformation, développé avec symfony 6.4, avec un backoffice de gestion complet.<br><br>
-						
-					</p>
-
-
-				</div>
-
-
-			</a>
-
-
-			
-			<a class="exp-card" href="https://github.com/manerr/neugen">
-
-				<div class="exp-logo">
-					<div class="exp-logo-inner">
-						<img src="assets/laptop.svg" alt="a laptop icon">
-					</div>
-				</div>
-				<div class="exp-body">
-
-					<div class="exp-header">
-						<p class="exp-platform">
-							JS
-						</p>
-						<p class="exp-platform">
-							Appli web
-						</p>
-
-						<p class="exp-type">
-							Projet
-						</p>
-
-					</div>
-
-
-					<h3>Neugen</h3>
-					<p class="exp-desc">
-						Générateur CSS basé sur la trend du neuromorphisme.<br><br>
-						
-					</p>
-
-
-				</div>
-
-
-			</a>
-
-
-
-		</article>
-
-		
-
-
-	</section>
-
-
-    <footer>
-
-		<div id="footer-body">
-			<p>Paul Thorel – Développeur fullstack – 2023/26 &copy;</p>
-			<div>
-				<a class="exp-platform hover" href="https://github.com/manerr/" referrerpolicy="no-referrer" target="_blank" >Github</a>
-			<a class="exp-platform hover" href="https://youtube.com/@manerr" referrerpolicy="no-referrer" target="_blank" >Youtube</a>
-			</div>
-		</div>
-
-    </footer>
-
+	<script type="module" src="./src/js/main.js"></script>
 </body>
+
+</html>
+
 </html>
